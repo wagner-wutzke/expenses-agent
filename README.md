@@ -195,12 +195,12 @@ Find a cordless drill with two batteries and a carrying case priced between $100
     <img src="docs/images/pennywise-04.png" width="750" alt="Finding products within a price range"/>
 </p>
 <br/>
----
+***
 <p style="text-align:center">
     <img src="docs/images/pennywise-05.png" width="750" alt="Request / Response info for product search"/>
 </p>
 <br/>
----
+<hr>
 
 Product Search MCP Server GitHub Repository:\
 => [https://github.com/wagner-wutzke/mcp-server-product-search](https://github.com/wagner-wutzke/mcp-server-product-search)
