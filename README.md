@@ -96,11 +96,11 @@ complete record of every
 internal model operation.
 
 <p style="text-align:center">
-    <img src="docs/images/pennywise-01.png" width="750" alt="">
+  <img src="docs/images/pennywise-01.png" width="750" alt="">
 </p>
 ---
 <p style="text-align:center">
-    <img src="docs/images/pennywise-03.png" width="750" alt="">
+  <img src="docs/images/pennywise-03.png" width="750" alt="">
 </p>
 ---
 
