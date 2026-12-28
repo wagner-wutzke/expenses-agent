@@ -67,7 +67,8 @@ internal model operation.
 
 <p style="text-align:center">
     <img src="docs/images/pennywise-01.png" width="750">
-    <br/><br/>
+</p>
+<p style="text-align:center">
     <img src="docs/images/pennywise-03.png" width="750">
 </p>
 
@@ -137,7 +138,8 @@ Find a cordless drill with two batteries and a carrying case priced between $100
 
 <p style="text-align:center">
     <img src="docs/images/pennywise-04.png" width="750"/>
-    <br/><br/>
+</p>
+<p style="text-align:center">
     <img src="docs/images/pennywise-05.png" width="750"/>
 </p>
 
