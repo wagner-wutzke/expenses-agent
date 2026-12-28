@@ -96,11 +96,11 @@ complete record of every
 internal model operation.
 
 <p style="text-align:center">
-  <img src="docs/images/pennywise-01.png" width="750" alt="">
+  <img src="docs/images/pennywise-01.png" width="750" alt="Monthly expenses within a category">
 </p>
 <br/>
 <p style="text-align:center">
-  <img src="docs/images/pennywise-03.png" width="750" alt="">
+  <img src="docs/images/pennywise-03.png" width="750" alt="Spending by category in the last 3 months">
 </p>
 <br/>
 
@@ -192,11 +192,11 @@ Find a cordless drill with two batteries and a carrying case priced between $100
 ```
 
 <p style="text-align:center">
-    <img src="docs/images/pennywise-04.png" width="750" alt=""/>
+    <img src="docs/images/pennywise-04.png" width="750" alt="Finding products within a price range" />
 </p>
 <br/>
 <p style="text-align:center">
-    <img src="docs/images/pennywise-05.png" width="750" alt=""/>
+    <img src="docs/images/pennywise-05.png" width="750" alt="Request / Response info for product search"/>
 </p>
 <br/>
 
@@ -270,41 +270,20 @@ historically.
 ### `ChatClient` configuration
 
 `ChatConfiguration` creates a reusable `ChatClient`, loads the system prompt as a Spring `Resource`,
-and adds default
-advisors:
+and adds default advisors:
 
 ```java
 return ChatClient.builder(chatModel)
-    .
-
-defaultSystem(systemPrompt, StandardCharsets.UTF_8)
-    .
-
-defaultAdvisors(
+    .defaultSystem(systemPrompt, StandardCharsets.UTF_8)
+    .defaultAdvisors(
         new SimpleLoggerAdvisor(Ordered.LOWEST_PRECEDENCE),
-        MessageChatMemoryAdvisor
-            .
-
-builder(chatMemory)
-           .
-
-build(),
-
-financialGuardrailAdvisor)
-    .
-
-defaultTools(
-    ToolCallbackProvider.from(
-        Arrays.stream(mcpToolCallbackProvider.getToolCallbacks())
-    .
-
-map(ChatConfiguration::traceToolCallback)
-        .
-
-toList()))
-    .
-
-build();
+        MessageChatMemoryAdvisor.builder(chatMemory).build(),
+        financialGuardrailAdvisor)
+    .defaultTools(
+        ToolCallbackProvider.from(Arrays.stream(mcpToolCallbackProvider.getToolCallbacks())
+    .map(ChatConfiguration::traceToolCallback)
+    .toList()))
+    .build();
 ```
 
 The MCP callbacks are wrapped before registration in the application so their invocations are
@@ -326,26 +305,12 @@ in
 ```java
 this.chatClient
     .prompt()
-    .
-
-user(userPrompt)
-    .
-
-advisors(a ->a.
-
-param(ChatMemory.CONVERSATION_ID, conversationId))
-    .
-
-tools(tools)
-    .
-
-toolContext(Map.of("conversationId", conversationId))
-    .
-
-call()
-    .
-
-chatResponse();
+    .user(userPrompt)
+    .advisors(a ->a.param(ChatMemory.CONVERSATION_ID, conversationId))
+    .tools(tools)
+    .toolContext(Map.of("conversationId", conversationId))
+    .call()
+    .chatResponse();
 ```
 
 ### Tool calling
@@ -403,21 +368,10 @@ request:
 
 ```java
 if(NEGATIVE_MONEY_PATTERN.matcher(userText)
-    .
-
-find() ||userText.
-
-toLowerCase().
-
-contains("negative"))
-    {
-    throw new
-
-IllegalArgumentException("Guardrail Blocked Action: ...");
-}
-    return callAdvisorChain.
-
-nextCall(chatClientRequest);
+    .find() || userText.toLowerCase().contains("negative")) {
+      throw new IllegalArgumentException("Guardrail Blocked Action: ...");
+    }
+    return callAdvisorChain.nextCall(chatClientRequest);
 ```
 
 ### Model usage metadata
