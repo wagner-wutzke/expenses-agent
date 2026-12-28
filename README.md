@@ -98,11 +98,11 @@ internal model operation.
 <p style="text-align:center">
   <img src="docs/images/pennywise-01.png" width="750" alt="Monthly expenses within a category">
 </p>
-<br/>
+---
 <p style="text-align:center">
   <img src="docs/images/pennywise-03.png" width="750" alt="Spending by category in the last 3 months">
 </p>
-<br/>
+---
 
 ## Architecture
 
@@ -194,7 +194,7 @@ Find a cordless drill with two batteries and a carrying case priced between $100
 <p style="text-align:center">
     <img src="docs/images/pennywise-04.png" width="750" alt="Finding products within a price range"/>
 </p>
-<hr style="height: 2px; background-color: black; border: none;">
+---
 <p style="text-align:center">
     <img src="docs/images/pennywise-05.png" width="750" alt="Request / Response info for product search"/>
 </p>
