@@ -98,11 +98,11 @@ internal model operation.
 <p style="text-align:center">
   <img src="docs/images/pennywise-01.png" width="750" alt="">
 </p>
----
+<br/>
 <p style="text-align:center">
   <img src="docs/images/pennywise-03.png" width="750" alt="">
 </p>
----
+<br/>
 
 ## Architecture
 
@@ -194,11 +194,11 @@ Find a cordless drill with two batteries and a carrying case priced between $100
 <p style="text-align:center">
     <img src="docs/images/pennywise-04.png" width="750" alt=""/>
 </p>
----
+<br/>
 <p style="text-align:center">
     <img src="docs/images/pennywise-05.png" width="750" alt=""/>
 </p>
----
+<br/>
 
 Product Search MCP Server GitHub Repository:\
 => [https://github.com/wagner-wutzke/mcp-server-product-search](https://github.com/wagner-wutzke/mcp-server-product-search)
